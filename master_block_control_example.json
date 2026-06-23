@@ -1,0 +1,1986 @@
+{
+  "1": {
+    "inputs": {
+      "D0_txt": 0,
+      "D0_img": 0,
+      "D1_txt": 0,
+      "D1_img": 0,
+      "D2_txt": 0,
+      "D2_img": 0,
+      "D3_txt": 0,
+      "D3_img": 0,
+      "D4_txt": 0,
+      "D4_img": 0,
+      "D5_txt": 0,
+      "D5_img": 0,
+      "model": [
+        "66",
+        0
+      ],
+      "clip": [
+        "67",
+        0
+      ]
+    },
+    "class_type": "FluxD0D5Block",
+    "_meta": {
+      "title": "Flux D‑Block Control (D0–D5)"
+    }
+  },
+  "2": {
+    "inputs": {
+      "block_index": 0,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "1",
+        0
+      ],
+      "clip": [
+        "1",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "3": {
+    "inputs": {
+      "block_index": 1,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "2",
+        0
+      ],
+      "clip": [
+        "2",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "4": {
+    "inputs": {
+      "block_index": 2,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "3",
+        0
+      ],
+      "clip": [
+        "3",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "5": {
+    "inputs": {
+      "block_index": 3,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "4",
+        0
+      ],
+      "clip": [
+        "4",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "6": {
+    "inputs": {
+      "block_index": 4,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "5",
+        0
+      ],
+      "clip": [
+        "5",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "7": {
+    "inputs": {
+      "block_index": 5,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "6",
+        0
+      ],
+      "clip": [
+        "6",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "8": {
+    "inputs": {
+      "D6_txt": 0,
+      "D6_img": 0,
+      "D7_txt": 0,
+      "D7_img": 0,
+      "D8_txt": 0,
+      "D8_img": 0,
+      "D9_txt": 0,
+      "D9_img": 0,
+      "D10_txt": 0,
+      "D10_img": 0,
+      "D11_txt": 0,
+      "D11_img": 0,
+      "D12_txt": 0,
+      "D12_img": 0,
+      "model": [
+        "7",
+        0
+      ],
+      "clip": [
+        "7",
+        1
+      ]
+    },
+    "class_type": "FluxD6D12Block",
+    "_meta": {
+      "title": "Flux D‑Block Control (D6–D12)"
+    }
+  },
+  "9": {
+    "inputs": {
+      "block_index": 6,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "8",
+        0
+      ],
+      "clip": [
+        "8",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "10": {
+    "inputs": {
+      "block_index": 7,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "9",
+        0
+      ],
+      "clip": [
+        "9",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "11": {
+    "inputs": {
+      "block_index": 8,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "10",
+        0
+      ],
+      "clip": [
+        "10",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "12": {
+    "inputs": {
+      "block_index": 9,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "11",
+        0
+      ],
+      "clip": [
+        "11",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "13": {
+    "inputs": {
+      "block_index": 10,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "12",
+        0
+      ],
+      "clip": [
+        "12",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "14": {
+    "inputs": {
+      "block_index": 11,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "13",
+        0
+      ],
+      "clip": [
+        "13",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "15": {
+    "inputs": {
+      "block_index": 12,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "14",
+        0
+      ],
+      "clip": [
+        "14",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "16": {
+    "inputs": {
+      "D13_txt": 0,
+      "D13_img": 0,
+      "D14_txt": 0,
+      "D14_img": 0,
+      "D15_txt": 0,
+      "D15_img": 0,
+      "D16_txt": 0,
+      "D16_img": 0,
+      "D17_txt": 0,
+      "D17_img": 0,
+      "D18_txt": 0,
+      "D18_img": 0,
+      "model": [
+        "15",
+        0
+      ],
+      "clip": [
+        "15",
+        1
+      ]
+    },
+    "class_type": "FluxD13D18Block",
+    "_meta": {
+      "title": "Flux D‑Block Control (D13–D18)"
+    }
+  },
+  "17": {
+    "inputs": {
+      "block_index": 13,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "16",
+        0
+      ],
+      "clip": [
+        "16",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "18": {
+    "inputs": {
+      "block_index": 14,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "17",
+        0
+      ],
+      "clip": [
+        "17",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "19": {
+    "inputs": {
+      "block_index": 15,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "18",
+        0
+      ],
+      "clip": [
+        "18",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "20": {
+    "inputs": {
+      "block_index": 16,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "19",
+        0
+      ],
+      "clip": [
+        "19",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "21": {
+    "inputs": {
+      "block_index": 17,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "20",
+        0
+      ],
+      "clip": [
+        "20",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "22": {
+    "inputs": {
+      "block_index": 18,
+      "txt_strength": 1,
+      "img_strength": 1,
+      "img_attn_qkv_delta": 0,
+      "img_attn_qkv_alpha": 1,
+      "img_attn_proj_delta": 0,
+      "img_attn_proj_alpha": 1,
+      "img_mlp_0_delta": 0,
+      "img_mlp_0_alpha": 1,
+      "img_mlp_2_delta": 0,
+      "img_mlp_2_alpha": 1,
+      "img_mod_lin_delta": 0,
+      "img_mod_lin_alpha": 1,
+      "txt_attn_qkv_delta": 0,
+      "txt_attn_qkv_alpha": 1,
+      "txt_attn_proj_delta": 0,
+      "txt_attn_proj_alpha": 1,
+      "txt_mlp_0_delta": 0,
+      "txt_mlp_0_alpha": 1,
+      "txt_mlp_2_delta": 0,
+      "txt_mlp_2_alpha": 1,
+      "txt_mod_lin_delta": 0,
+      "txt_mod_lin_alpha": 1,
+      "model": [
+        "21",
+        0
+      ],
+      "clip": [
+        "21",
+        1
+      ]
+    },
+    "class_type": "FluxDoubleBlockLoRA",
+    "_meta": {
+      "title": "Flux Double Block LoRA Emulator"
+    }
+  },
+  "23": {
+    "inputs": {
+      "S0_img": 0,
+      "S1_img": 0,
+      "S2_img": 0,
+      "S3_img": 0,
+      "S4_img": 0,
+      "S5_img": 0,
+      "model": [
+        "22",
+        0
+      ],
+      "clip": [
+        "22",
+        1
+      ]
+    },
+    "class_type": "FluxS0S5Block",
+    "_meta": {
+      "title": "Flux S‑Block Control (S0–S5)"
+    }
+  },
+  "24": {
+    "inputs": {
+      "block_index": 0,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "23",
+        0
+      ],
+      "clip": [
+        "23",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "25": {
+    "inputs": {
+      "block_index": 1,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "24",
+        0
+      ],
+      "clip": [
+        "24",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "26": {
+    "inputs": {
+      "block_index": 2,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "25",
+        0
+      ],
+      "clip": [
+        "25",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "27": {
+    "inputs": {
+      "block_index": 3,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "26",
+        0
+      ],
+      "clip": [
+        "26",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "28": {
+    "inputs": {
+      "block_index": 4,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "27",
+        0
+      ],
+      "clip": [
+        "27",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "29": {
+    "inputs": {
+      "block_index": 5,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "28",
+        0
+      ],
+      "clip": [
+        "28",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "30": {
+    "inputs": {
+      "S6_img": 0,
+      "S7_img": 0,
+      "S8_img": 0,
+      "S9_img": 0,
+      "S10_img": 0,
+      "S11_img": 0,
+      "S12_img": 0,
+      "model": [
+        "29",
+        0
+      ],
+      "clip": [
+        "29",
+        1
+      ]
+    },
+    "class_type": "FluxS6S12Block",
+    "_meta": {
+      "title": "Flux S‑Block Control (S6–S12)"
+    }
+  },
+  "31": {
+    "inputs": {
+      "block_index": 6,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "30",
+        0
+      ],
+      "clip": [
+        "30",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "32": {
+    "inputs": {
+      "block_index": 7,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "31",
+        0
+      ],
+      "clip": [
+        "31",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "33": {
+    "inputs": {
+      "block_index": 8,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "32",
+        0
+      ],
+      "clip": [
+        "32",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "34": {
+    "inputs": {
+      "block_index": 9,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "33",
+        0
+      ],
+      "clip": [
+        "33",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "35": {
+    "inputs": {
+      "block_index": 10,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "34",
+        0
+      ],
+      "clip": [
+        "34",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "36": {
+    "inputs": {
+      "block_index": 11,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "35",
+        0
+      ],
+      "clip": [
+        "35",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "37": {
+    "inputs": {
+      "block_index": 12,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "36",
+        0
+      ],
+      "clip": [
+        "36",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "38": {
+    "inputs": {
+      "S13_img": 0,
+      "S14_img": 0,
+      "S15_img": 0,
+      "S16_img": 0,
+      "S17_img": 0,
+      "S18_img": 0,
+      "S19_img": 0,
+      "S20_img": 0,
+      "model": [
+        "37",
+        0
+      ],
+      "clip": [
+        "37",
+        1
+      ]
+    },
+    "class_type": "FluxS13S20Block",
+    "_meta": {
+      "title": "Flux S‑Block Control (S13–S20)"
+    }
+  },
+  "39": {
+    "inputs": {
+      "block_index": 13,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "38",
+        0
+      ],
+      "clip": [
+        "38",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "40": {
+    "inputs": {
+      "block_index": 14,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "39",
+        0
+      ],
+      "clip": [
+        "39",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "41": {
+    "inputs": {
+      "block_index": 15,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "40",
+        0
+      ],
+      "clip": [
+        "40",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "42": {
+    "inputs": {
+      "block_index": 16,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "41",
+        0
+      ],
+      "clip": [
+        "41",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "43": {
+    "inputs": {
+      "block_index": 17,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "42",
+        0
+      ],
+      "clip": [
+        "42",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "44": {
+    "inputs": {
+      "block_index": 18,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "43",
+        0
+      ],
+      "clip": [
+        "43",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "45": {
+    "inputs": {
+      "block_index": 19,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "44",
+        0
+      ],
+      "clip": [
+        "44",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "46": {
+    "inputs": {
+      "block_index": 20,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "45",
+        0
+      ],
+      "clip": [
+        "45",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "47": {
+    "inputs": {
+      "S21_img": 0,
+      "S22_img": 0,
+      "S23_img": 0,
+      "S24_img": 0,
+      "S25_img": 0,
+      "S26_img": 0,
+      "S27_img": 0,
+      "S28_img": 0,
+      "model": [
+        "46",
+        0
+      ],
+      "clip": [
+        "46",
+        1
+      ]
+    },
+    "class_type": "FluxS21S28Block",
+    "_meta": {
+      "title": "Flux S‑Block Control (S21–S28)"
+    }
+  },
+  "48": {
+    "inputs": {
+      "block_index": 21,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "47",
+        0
+      ],
+      "clip": [
+        "47",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "49": {
+    "inputs": {
+      "block_index": 22,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "48",
+        0
+      ],
+      "clip": [
+        "48",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "50": {
+    "inputs": {
+      "block_index": 23,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "49",
+        0
+      ],
+      "clip": [
+        "49",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "51": {
+    "inputs": {
+      "block_index": 24,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "50",
+        0
+      ],
+      "clip": [
+        "50",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "52": {
+    "inputs": {
+      "block_index": 25,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "51",
+        0
+      ],
+      "clip": [
+        "51",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "53": {
+    "inputs": {
+      "block_index": 26,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "52",
+        0
+      ],
+      "clip": [
+        "52",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "54": {
+    "inputs": {
+      "block_index": 27,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "53",
+        0
+      ],
+      "clip": [
+        "53",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "55": {
+    "inputs": {
+      "block_index": 28,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "54",
+        0
+      ],
+      "clip": [
+        "54",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "56": {
+    "inputs": {
+      "S29_img": 0,
+      "S30_img": 0,
+      "S31_img": 0,
+      "S32_img": 0,
+      "S33_img": 0,
+      "S34_img": 0,
+      "S35_img": 0,
+      "S36_img": 0,
+      "S37_img": 0,
+      "model": [
+        "55",
+        0
+      ],
+      "clip": [
+        "55",
+        1
+      ]
+    },
+    "class_type": "FluxS29S37Block",
+    "_meta": {
+      "title": "Flux S‑Block Control (S29–S37)"
+    }
+  },
+  "57": {
+    "inputs": {
+      "block_index": 29,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "56",
+        0
+      ],
+      "clip": [
+        "56",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "58": {
+    "inputs": {
+      "block_index": 30,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "57",
+        0
+      ],
+      "clip": [
+        "57",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "59": {
+    "inputs": {
+      "block_index": 31,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "58",
+        0
+      ],
+      "clip": [
+        "58",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "60": {
+    "inputs": {
+      "block_index": 32,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "59",
+        0
+      ],
+      "clip": [
+        "59",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "61": {
+    "inputs": {
+      "block_index": 33,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "60",
+        0
+      ],
+      "clip": [
+        "60",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "62": {
+    "inputs": {
+      "block_index": 34,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "61",
+        0
+      ],
+      "clip": [
+        "61",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "63": {
+    "inputs": {
+      "block_index": 35,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "62",
+        0
+      ],
+      "clip": [
+        "62",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "64": {
+    "inputs": {
+      "block_index": 36,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "63",
+        0
+      ],
+      "clip": [
+        "63",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "65": {
+    "inputs": {
+      "block_index": 37,
+      "strength": 1,
+      "linear1_delta": 0,
+      "linear1_alpha": 1,
+      "linear2_delta": 0,
+      "linear2_alpha": 1,
+      "modulation_lin_delta": 0,
+      "modulation_lin_alpha": 1,
+      "model": [
+        "64",
+        0
+      ],
+      "clip": [
+        "64",
+        1
+      ]
+    },
+    "class_type": "FluxSingleBlockLoRA",
+    "_meta": {
+      "title": "Flux Single Block LoRA Emulator"
+    }
+  },
+  "66": {
+    "inputs": {
+      "unet_name": "Flux1_unet\\flux1-dev.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model"
+    }
+  },
+  "67": {
+    "inputs": {
+      "clip_name1": "Flux1_Clips\\clip_l.safetensors",
+      "clip_name2": "Flux1_Clips\\t5xxl_fp16.safetensors",
+      "type": "flux",
+      "device": "default"
+    },
+    "class_type": "DualCLIPLoader",
+    "_meta": {
+      "title": "DualCLIPLoader"
+    }
+  },
+  "68": {
+    "inputs": {
+      "vae_name": "Flux1_vae\\ae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  },
+  "69": {
+    "inputs": {
+      "seed": 0,
+      "steps": 20,
+      "cfg": 2,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "65",
+        0
+      ],
+      "positive": [
+        "75",
+        0
+      ],
+      "negative": [
+        "72",
+        0
+      ],
+      "latent_image": [
+        "70",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler"
+    }
+  },
+  "70": {
+    "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage",
+    "_meta": {
+      "title": "Empty Latent Image"
+    }
+  },
+  "71": {
+    "inputs": {
+      "samples": [
+        "69",
+        0
+      ],
+      "vae": [
+        "68",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode"
+    }
+  },
+  "72": {
+    "inputs": {
+      "text": "distorted anatomy, missing limbs, warped hands, extreme stylization, harsh outlines, over‑sharpening, text artifacts, watermark, logo, cropped head, cutoff shoulders, vignette, blur, noise, low detail",
+      "clip": [
+        "67",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "74": {
+    "inputs": {
+      "filename_prefix": "ComfyUI",
+      "images": [
+        "71",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image"
+    }
+  },
+  "75": {
+    "inputs": {
+      "text": "A detailed portrait of a human figure, standing in a natural outdoor environment.\nForeground: soft atmospheric elements such as drifting dust, light mist, or subtle particles.\nMidground: simple environmental shapes like trees, rocks, or abstract structures.\nBackground: soft depth‑of‑field landscape fading into distance.\nThe figure is wearing neutral, non‑specific clothing with clean textures and natural folds.\nLighting: soft directional light with gentle highlights and shadows.\nStyle: semi‑realistic illustration with balanced colors and clean edges.\nFraming: full upper‑body composition, centered, with complete shoulders visible.\nMood: calm, neutral, and atmospheric.\nDesigned to demonstrate composition control, lighting response, and texture clarity.",
+      "clip": [
+        "65",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  }
+}

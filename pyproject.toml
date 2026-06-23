@@ -1,0 +1,27 @@
+[project]
+name = "comfy-tools"
+version = "0.1.0"
+description = "ComfyUI batch and slider sweep utilities with desktop GUIs."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.28",
+    "websocket-client>=1.5",
+]
+py_modules = ["comfy_batch_ui", "comfy_block_sweep", "create_shortcuts"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: Microsoft :: Windows",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+comfy-block-sweep = "comfy_block_sweep:main"
+comfy-batch-ui = "comfy_batch_ui:main"
+
+[build-system]
+requires = ["setuptools>=65.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
